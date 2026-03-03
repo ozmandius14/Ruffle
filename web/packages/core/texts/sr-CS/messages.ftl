@@ -41,7 +41,7 @@ error-wasm-not-found =
     Ako problem i dalje postoji, možda ćete morati da koristite podešavanje "publicPath": pogledajte Ruffleovu viki stranicu za pomoć.
 error-wasm-mime-type =
     Ruffle je naišao na ozbiljan problem prilikom pokušaja inicijalizacije.
-    Ovaj veb server ne služi ".wasm" datoteke sa ispravnim MIME tipom.
+    Ovaj veb server ne služi „.wasm“ datoteke sa ispravnim MIME tipom.
     Ako ste administrator servera, obratite se Ruffleovom vikiju za pomoć.
 error-invalid-swf =
     Ruffle ne može da analizira traženu datoteku.
