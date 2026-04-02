@@ -14,7 +14,7 @@ workspace = true
 clap = { workspace = true }
 cpal = { workspace = true }
 egui = { workspace = true }
-egui_extras = { version = "0.33.3", default-features = false, features = ["image"] }
+egui_extras = { version = "0.34.1", default-features = false, features = ["image"] }
 egui-wgpu = { version = "0.33.3", features = ["winit"] }
 image = { workspace = true, features = ["png"] }
 egui-winit = "0.33.3"
@@ -28,7 +28,7 @@ ruffle_frontend_utils = { path = "../frontend-utils", features = ["cpal", "fs", 
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
 tracing-appender = "0.2.4"
-winit = "0.30.12"
+winit = "0.30.13"
 webbrowser = "1.0.6"
 url = { workspace = true }
 dirs = "6.0"
