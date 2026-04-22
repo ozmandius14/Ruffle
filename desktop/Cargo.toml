@@ -27,9 +27,9 @@ ruffle_video_external = { path = "../video/external", features = ["openh264"], o
 ruffle_frontend_utils = { path = "../frontend-utils", features = ["cpal", "fs", "navigator"] }
 tracing = { workspace = true }
 tracing-subscriber = { workspace = true }
-tracing-appender = "0.2.4"
+tracing-appender = "0.2.5"
 winit = "0.30.12"
-webbrowser = "1.0.6"
+webbrowser = "1.2.1"
 url = { workspace = true }
 dirs = "6.0"
 rfd = { workspace = true }
